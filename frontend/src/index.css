@@ -1,0 +1,99 @@
+/* Modernized Global Styles */
+#root {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  min-width: 100vw;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* Use MUI theme background via CssBaseline/Box wrapper */
+  background: transparent;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 1.5rem 1rem 1rem 1rem;
+  background: rgba(255,255,255,0.95);
+  border-bottom: 1px solid #e0e7ff;
+  box-shadow: 0 4px 24px rgba(99,102,241,0.07);
+  backdrop-filter: blur(12px);
+}
+
+.logo-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.logo {
+  height: 4em;
+  padding: 0.5rem;
+  transition: filter 300ms, transform 200ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #6366f1aa);
+  transform: scale(1.08) rotate(-2deg);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+  min-width: 100vw;
+  padding: 2.5rem 1rem;
+  gap: 2.5rem;
+}
+
+.webcam-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 100vw;
+  aspect-ratio: 6 / 5;
+  background: rgba(255,255,255,0.98);
+  border: 2px solid #e0e7ff;
+  border-radius: 20px;
+  box-shadow: 0 6px 24px rgba(99,102,241,0.08);
+  overflow: hidden;
+}
+
+.webcam {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+button {
+  border-radius: 20px;
+  width: 100%;
+  max-width: 340px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  box-shadow: 0 2px 8px rgba(99,102,241,0.07);
+  transition: box-shadow 0.2s, transform 0.2s;
+}
+button:hover {
+  box-shadow: 0 6px 20px rgba(99,102,241,0.13);
+  transform: translateY(-2px) scale(1.03);
+}
+
+.footer {
+  text-align: center;
+  padding: 1.5rem 1rem;
+  font-size: 1rem;
+  color: #64748b;
+  background: transparent;
+}

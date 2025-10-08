@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flow Diagram Viewer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .diagram-container {
+            width: 100%;
+            overflow: auto;
+            margin-top: 20px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+        }
+        .diagram-container svg {
+            width: 100%;
+            height: auto;
+        }
+        .instructions {
+            margin-top: 20px;
+            padding: 15px;
+            background-color: #f0f4ff;
+            border-left: 4px solid #6366f1;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>SecureDigiWallet Flow Diagram</h1>
+        
+        <div class="instructions">
+            <p><strong>Instructions:</strong></p>
+            <p>This page displays the flow diagram for the SecureDigiWallet application. You can:</p>
+            <ul>
+                <li>Scroll to view different parts of the diagram</li>
+                <li>Use browser zoom (Ctrl + or Ctrl -) to adjust the size</li>
+            </ul>
+        </div>
+        
+        <div class="diagram-container">
+            <!-- SVG content is embedded directly below -->
+            <object data="flow-diagram.svg" type="image/svg+xml" width="100%" height="800px">
+                Your browser does not support SVG
+            </object>
+        </div>
+    </div>
+</body>
+</html>

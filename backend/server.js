@@ -1,5 +1,6 @@
 // Minimal HTTPS Express backend for /api/users/update-profile
 const fs = require('fs');
+const path = require('path');
 const https = require('https');
 const express = require('express');
 const multer = require('multer');
@@ -41,9 +42,10 @@ app.put('/api/users/update-profile', upload.single('document'), async (req, res)
   }
 });
 
+const certDir = path.join(__dirname, '..', '.cert');
 const options = {
-  key: fs.readFileSync('c:\\Users\\ssvk3\\Downloads\\secureDigi\\.cert\\dev-key.pem'),
-  cert: fs.readFileSync('c:\\Users\\ssvk3\\Downloads\\secureDigi\\.cert\\dev-cert.pem'),
+  key: fs.readFileSync(path.join(certDir, 'dev-key.pem')),
+  cert: fs.readFileSync(path.join(certDir, 'dev-cert.pem')),
 };
 
 https.createServer(options, app).listen(3000, '0.0.0.0', () => {

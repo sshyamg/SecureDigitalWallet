@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="800" viewBox="0 0 1000 800">
+  <!-- Styles -->
+  <style>
+    .box { fill: #f8fafc; stroke: #6366f1; stroke-width: 2; rx: 10; ry: 10; }
+    .box-dark { fill: #1e293b; stroke: #8b5cf6; stroke-width: 2; rx: 10; ry: 10; }
+    .title { font-family: Arial; font-size: 16px; font-weight: bold; fill: #1e293b; text-anchor: middle; }
+    .title-dark { font-family: Arial; font-size: 16px; font-weight: bold; fill: #f8fafc; text-anchor: middle; }
+    .subtitle { font-family: Arial; font-size: 12px; fill: #64748b; text-anchor: middle; }
+    .subtitle-dark { font-family: Arial; font-size: 12px; fill: #cbd5e1; text-anchor: middle; }
+    .arrow { stroke: #6366f1; stroke-width: 2; fill: none; marker-end: url(#arrowhead); }
+    .arrow-dark { stroke: #8b5cf6; stroke-width: 2; fill: none; marker-end: url(#arrowhead-dark); }
+    .dashed { stroke-dasharray: 5,5; }
+    .api-box { fill: #dbeafe; stroke: #3b82f6; stroke-width: 2; rx: 8; ry: 8; }
+    .api-title { font-family: Arial; font-size: 14px; font-weight: bold; fill: #1e40af; text-anchor: middle; }
+  </style>
+  
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#6366f1" />
+    </marker>
+    <marker id="arrowhead-dark" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#8b5cf6" />
+    </marker>
+  </defs>
+  
+  <!-- Title -->
+  <text x="500" y="30" font-family="Arial" font-size="24" font-weight="bold" fill="#1e293b" text-anchor="middle">SecureDigiWallet Application Flow</text>
+  
+  <!-- Frontend Components -->
+  <g transform="translate(0, 60)">
+    <!-- App Component -->
+    <rect x="400" y="0" width="200" height="80" class="box" />
+    <text x="500" y="30" class="title">App.jsx</text>
+    <text x="500" y="50" class="subtitle">Main Application Container</text>
+    <text x="500" y="70" class="subtitle">Theme &amp; Auth Provider</text>
+    
+    <!-- HomePage -->
+    <rect x="100" y="140" width="160" height="60" class="box" />
+    <text x="180" y="170" class="title">HomePage</text>
+    <text x="180" y="190" class="subtitle">Landing Page</text>
+    
+    <!-- AuthPage -->
+    <rect x="300" y="140" width="160" height="60" class="box" />
+    <text x="380" y="170" class="title">AuthPage</text>
+    <text x="380" y="190" class="subtitle">User Authentication</text>
+    
+    <!-- DocumentScanner -->
+    <rect x="500" y="140" width="160" height="60" class="box" />
+    <text x="580" y="170" class="title">DocumentScanner</text>
+    <text x="580" y="190" class="subtitle">ID Document Processing</text>
+    
+    <!-- FaceAuthentication -->
+    <rect x="500" y="240" width="160" height="60" class="box" />
+    <text x="580" y="270" class="title">FaceAuthentication</text>
+    <text x="580" y="290" class="subtitle">Biometric Verification</text>
+    
+    <!-- Dashboard -->
+    <rect x="500" y="340" width="160" height="60" class="box" />
+    <text x="580" y="370" class="title">Dashboard</text>
+    <text x="580" y="390" class="subtitle">User Portal</text>
+    
+    <!-- AdminLogin -->
+    <rect x="700" y="140" width="160" height="60" class="box" />
+    <text x="780" y="170" class="title">AdminLogin</text>
+    <text x="780" y="190" class="subtitle">Admin Authentication</text>
+    
+    <!-- AdminDashboard -->
+    <rect x="700" y="240" width="160" height="60" class="box" />
+    <text x="780" y="270" class="title">AdminDashboard</text>
+    <text x="780" y="290" class="subtitle">Admin Portal</text>
+    
+    <!-- QRVerification -->
+    <rect x="700" y="340" width="160" height="60" class="box" />
+    <text x="780" y="370" class="title">QRVerification</text>
+    <text x="780" y="390" class="subtitle">QR Code Verification</text>
+    
+    <!-- Header -->
+    <rect x="100" y="240" width="160" height="60" class="box" />
+    <text x="180" y="270" class="title">Header</text>
+    <text x="180" y="290" class="subtitle">Navigation & Theme Toggle</text>
+    
+    <!-- AuthContext -->
+    <rect x="300" y="240" width="160" height="60" class="box-dark" />
+    <text x="380" y="270" class="title-dark">AuthContext</text>
+    <text x="380" y="290" class="subtitle-dark">Authentication State</text>
+  </g>
+  
+  <!-- Backend Components -->
+  <g transform="translate(0, 450)">
+    <rect x="400" y="0" width="200" height="80" class="api-box" />
+    <text x="500" y="30" class="api-title">Backend Server</text>
+    <text x="500" y="50" class="subtitle">Express.js HTTPS Server</text>
+    <text x="500" y="70" class="subtitle">User Profile Management</text>
+    
+    <!-- API Endpoints -->
+    <rect x="200" y="120" width="180" height="50" class="api-box" />
+    <text x="290" y="150" class="api-title">PUT /api/users/update-profile</text>
+    
+    <!-- Database -->
+    <rect x="620" y="120" width="180" height="50" class="api-box" />
+    <text x="710" y="150" class="api-title">User Data Storage</text>
+  </g>
+  
+  <!-- Utilities -->
+  <g transform="translate(0, 600)">
+    <rect x="100" y="0" width="160" height="60" class="box" />
+    <text x="180" y="30" class="title">loadModels.js</text>
+    <text x="180" y="50" class="subtitle">Face-API Model Loading</text>
+    
+    <rect x="300" y="0" width="160" height="60" class="box" />
+    <text x="380" y="30" class="title">documentUtils.js</text>
+    <text x="380" y="50" class="subtitle">Document Processing</text>
+    
+    <rect x="500" y="0" width="160" height="60" class="box" />
+    <text x="580" y="30" class="title">submissionStore.js</text>
+    <text x="580" y="50" class="subtitle">Data Management</text>
+  </g>
+  
+  <!-- Flow Arrows -->
+  <!-- App to Components -->
+  <path d="M 500 140 L 500 110 L 180 110 L 180 140" class="arrow" />
+  <path d="M 500 140 L 500 110 L 380 110 L 380 140" class="arrow" />
+  <path d="M 500 140 L 500 110 L 580 110 L 580 140" class="arrow" />
+  <path d="M 500 140 L 500 110 L 780 110 L 780 140" class="arrow" />
+  
+  <!-- Auth Flow -->
+  <path d="M 380 200 L 380 240" class="arrow" />
+  <path d="M 460 270 L 500 270" class="arrow" />
+  
+  <!-- Document Flow -->
+  <path d="M 580 200 L 580 240" class="arrow" />
+  <path d="M 580 300 L 580 340" class="arrow" />
+  
+  <!-- Admin Flow -->
+  <path d="M 780 200 L 780 240" class="arrow" />
+  <path d="M 780 300 L 780 340" class="arrow dashed" />
+  
+  <!-- Header to Auth -->
+  <path d="M 260 270 L 300 270" class="arrow" />
+  
+  <!-- Backend Connections -->
+  <path d="M 500 450 L 500 400" class="arrow dashed" />
+  <path d="M 400 500 L 290 500 L 290 570" class="arrow" />
+  <path d="M 600 500 L 710 500 L 710 570" class="arrow" />
+  
+  <!-- Utilities to Components -->
+  <path d="M 180 600 L 180 550 L 500 550 L 500 400" class="arrow dashed" />
+  <path d="M 380 600 L 380 550 L 500 550" class="arrow dashed" />
+  <path d="M 580 600 L 580 550 L 500 550" class="arrow dashed" />
+  
+  <!-- Legend -->
+  <g transform="translate(750, 600)">
+    <text x="0" y="20" font-family="Arial" font-size="14" font-weight="bold" fill="#1e293b">Legend:</text>
+    
+    <line x1="0" y1="40" x2="30" y2="40" class="arrow" />
+    <text x="40" y="45" font-family="Arial" font-size="12" fill="#1e293b">Direct Flow</text>
+    
+    <line x1="0" y1="60" x2="30" y2="60" class="arrow dashed" />
+    <text x="40" y="65" font-family="Arial" font-size="12" fill="#1e293b">Conditional/Async Flow</text>
+    
+    <rect x="0" y="80" width="30" height="20" class="box" />
+    <text x="40" y="95" font-family="Arial" font-size="12" fill="#1e293b">Frontend Component</text>
+    
+    <rect x="0" y="110" width="30" height="20" class="box-dark" />
+    <text x="40" y="125" font-family="Arial" font-size="12" fill="#1e293b">Context Provider</text>
+    
+    <rect x="0" y="140" width="30" height="20" class="api-box" />
+    <text x="40" y="155" font-family="Arial" font-size="12" fill="#1e293b">Backend Component</text>
+  </g>
+</svg>

@@ -7,6 +7,7 @@ import { fileURLToPath } from 'url'
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
 const rootDir = path.resolve(__dirname, '..')
+const certDir = path.join(rootDir, '.cert')
 
 // https://vitejs.dev/config/
 export default defineConfig({
@@ -15,8 +16,8 @@ export default defineConfig({
     host: '0.0.0.0',
     port: 5173, // or your preferred port
     https: {
-      key: fs.readFileSync(path.join(rootDir, '192.168.1.9+2-key.pem')),
-      cert: fs.readFileSync(path.join(rootDir, '192.168.1.9+2.pem')),
+      key: fs.readFileSync(path.join(certDir, 'dev-key.pem')),
+      cert: fs.readFileSync(path.join(certDir, 'dev-cert.pem')),
     },
     proxy: {
       // Forward API calls to backend running on the admin machine

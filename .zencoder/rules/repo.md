@@ -11,8 +11,7 @@ Secure Digital Wallet is a digital identity and document verification system tha
 ## Repository Structure
 - **SecureDigitalWallet/**: Frontend React application for the digital wallet interface
 - **backend/**: Express.js backend server handling API requests
-- **.cert/**: SSL certificates for secure local development
-- **192.168.1.9+2.pem & 192.168.1.9+2-key.pem**: SSL certificates for the frontend
+- **.cert/**: SSL certificates for secure local development (used by frontend and backend)
 
 ## Projects
 

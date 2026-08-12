@@ -1,0 +1,25 @@
+# Local directories
+/.cert/
+/.git_disabled/
+/.vscode/
+
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Production build outputs
+dist/
+**/dist/
+
+# Secret & certificate files
+*.pem
+*.key
+.env
+.env.*
+
+# Vite temporary files
+*.timestamp-*.mjs
+
+# Operating System files
+.DS_Store
+Thumbs.db
